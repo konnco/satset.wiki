@@ -58,5 +58,6 @@ $user = User::find(1);
 SSResponse::make()
    ->content("")
    ->code(200)
-   ->headers([]);
+   ->headers([])
+   ->send();
 ```
