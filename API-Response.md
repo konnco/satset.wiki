@@ -46,3 +46,17 @@ $user = User::find(1);
 
 SSResponse::error(message: 'Cannot find data', content: $user->toArray(), headers: []);
 ```
+
+## Kostum Builder
+atau anda juga dapat menggunakan kostum builder sebagai dasar untuk response Anda
+
+```php
+use Konnco\SatSet\SSResponse;
+
+$user = User::find(1);
+
+SSResponse::make()
+   ->content("")
+   ->code(200)
+   ->headers([]);
+```
